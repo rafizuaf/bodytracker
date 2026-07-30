@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Personal tracker: always dynamic (session + MongoDB)
 };
 
 export default nextConfig;
